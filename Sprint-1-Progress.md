@@ -1,4 +1,4 @@
-# CareTrack Connect – Sprint Progress & Scrum Meeting Log
+# Sprint-1 Progress & Scrum Meeting Log
 
 ## Project Overview
 
