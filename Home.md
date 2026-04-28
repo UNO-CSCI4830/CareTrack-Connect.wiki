@@ -1,4 +1,4 @@
-# Project Overview
+# CareTrack Connect – Project Overview
 
 CareTrack Connect is a healthcare-focused web application designed to support patient symptom tracking, doctor monitoring, secure communication, and healthcare-friendly usability.
 
@@ -30,7 +30,7 @@ We followed an Agile Scrum workflow using:
 - Continuous feature integration
 
 ---
-# CareTrack Connect – Project Timeline
+# Project Timeline
 
 | Milestone | Date |
 |-----------|------|
