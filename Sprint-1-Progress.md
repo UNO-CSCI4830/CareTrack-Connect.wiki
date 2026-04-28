@@ -1,40 +1,5 @@
 # Sprint-1 Progress & Scrum Meeting Log
 
-## Project Overview
-
-CareTrack Connect is a healthcare-focused web application designed to support patient symptom tracking, doctor monitoring, secure communication, and healthcare-friendly usability.
-
-This page documents our scrum meetings, sprint planning, development progress, team contributions, and completed milestones.
-
----
-
-# Team Members
-
-- Zerin Shaima Meem
-- Robert Lake
-- Charles Dougherty
-- Charlie Henningsen
-- Salah Aldyn Khair Allah
-- Jessica Miller
-- Mohammed Njie
-
----
-
-# Development Methodology
-
-We followed an Agile Scrum workflow using:
-
-- Weekly progress reviews
-- Discord communication
-- GitHub Kanban board
-- Sprint planning
-- Collaborative development
-- Continuous feature integration
-
----
-
-# Timeline of Progress
-
 ---
 
 ## Week of February 1
